@@ -2,7 +2,9 @@
 
 A Deep Q-Network that learns to play Tic-Tac-Toe from rewards only — no supervised move labels. It is trained against a mix of a perfect Minimax opponent and weaker baselines, then plays you in a Pygame interface.
 
-![demo](docs/demo.gif)
+<p align="center">
+  <img src="docs/demo.gif" alt="demo" width="420">
+</p>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/release/python-3110/)
